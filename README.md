@@ -24,6 +24,7 @@ This repository is created to push my daily leetcode problems into github
 | [0904-fruit-into-baskets](https://github.com/srikrishna0704/leetcode_problems/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/srikrishna0704/leetcode_problems/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/srikrishna0704/leetcode_problems/tree/master/0992-subarrays-with-k-different-integers) |
+| [1002-find-common-characters](https://github.com/srikrishna0704/leetcode_problems/tree/master/1002-find-common-characters) |
 | [1004-max-consecutive-ones-iii](https://github.com/srikrishna0704/leetcode_problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/srikrishna0704/leetcode_problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/srikrishna0704/leetcode_problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -119,6 +120,7 @@ This repository is created to push my daily leetcode problems into github
 | [0930-binary-subarrays-with-sum](https://github.com/srikrishna0704/leetcode_problems/tree/master/0930-binary-subarrays-with-sum) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/srikrishna0704/leetcode_problems/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0992-subarrays-with-k-different-integers](https://github.com/srikrishna0704/leetcode_problems/tree/master/0992-subarrays-with-k-different-integers) |
+| [1002-find-common-characters](https://github.com/srikrishna0704/leetcode_problems/tree/master/1002-find-common-characters) |
 | [1248-count-number-of-nice-subarrays](https://github.com/srikrishna0704/leetcode_problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/srikrishna0704/leetcode_problems/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/srikrishna0704/leetcode_problems/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
@@ -133,6 +135,7 @@ This repository is created to push my daily leetcode problems into github
 | [0076-minimum-window-substring](https://github.com/srikrishna0704/leetcode_problems/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/srikrishna0704/leetcode_problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/srikrishna0704/leetcode_problems/tree/master/0678-valid-parenthesis-string) |
+| [1002-find-common-characters](https://github.com/srikrishna0704/leetcode_problems/tree/master/1002-find-common-characters) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/srikrishna0704/leetcode_problems/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Binary Search
 |  |
