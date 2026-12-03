@@ -27,6 +27,7 @@ This repository is created to push my daily leetcode problems into github
 | [1004-max-consecutive-ones-iii](https://github.com/srikrishna0704/leetcode_problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/srikrishna0704/leetcode_problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/srikrishna0704/leetcode_problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1855-maximum-distance-between-a-pair-of-values](https://github.com/srikrishna0704/leetcode_problems/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/srikrishna0704/leetcode_problems/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/srikrishna0704/leetcode_problems/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2784-check-if-array-is-good](https://github.com/srikrishna0704/leetcode_problems/tree/master/2784-check-if-array-is-good) |
@@ -138,6 +139,7 @@ This repository is created to push my daily leetcode problems into github
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/srikrishna0704/leetcode_problems/tree/master/0222-count-complete-tree-nodes) |
 | [1004-max-consecutive-ones-iii](https://github.com/srikrishna0704/leetcode_problems/tree/master/1004-max-consecutive-ones-iii) |
+| [1855-maximum-distance-between-a-pair-of-values](https://github.com/srikrishna0704/leetcode_problems/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -211,6 +213,7 @@ This repository is created to push my daily leetcode problems into github
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/srikrishna0704/leetcode_problems/tree/master/0455-assign-cookies) |
+| [1855-maximum-distance-between-a-pair-of-values](https://github.com/srikrishna0704/leetcode_problems/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/srikrishna0704/leetcode_problems/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Greedy
 |  |
