@@ -117,6 +117,7 @@ This repository is created to push my daily leetcode problems into github
 | [0076-minimum-window-substring](https://github.com/srikrishna0704/leetcode_problems/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/srikrishna0704/leetcode_problems/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/srikrishna0704/leetcode_problems/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0160-intersection-of-two-linked-lists](https://github.com/srikrishna0704/leetcode_problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0424-longest-repeating-character-replacement](https://github.com/srikrishna0704/leetcode_problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0525-contiguous-array](https://github.com/srikrishna0704/leetcode_problems/tree/master/0525-contiguous-array) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/srikrishna0704/leetcode_problems/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -216,6 +217,7 @@ This repository is created to push my daily leetcode problems into github
 | [0019-remove-nth-node-from-end-of-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/srikrishna0704/leetcode_problems/tree/master/0021-merge-two-sorted-lists) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/srikrishna0704/leetcode_problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/srikrishna0704/leetcode_problems/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0234-palindrome-linked-list) |
@@ -230,6 +232,7 @@ This repository is created to push my daily leetcode problems into github
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/srikrishna0704/leetcode_problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0234-palindrome-linked-list) |
 | [0455-assign-cookies](https://github.com/srikrishna0704/leetcode_problems/tree/master/0455-assign-cookies) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/srikrishna0704/leetcode_problems/tree/master/1855-maximum-distance-between-a-pair-of-values) |
