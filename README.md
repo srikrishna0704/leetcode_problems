@@ -217,12 +217,14 @@ This repository is created to push my daily leetcode problems into github
 | [0021-merge-two-sorted-lists](https://github.com/srikrishna0704/leetcode_problems/tree/master/0021-merge-two-sorted-lists) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0203-remove-linked-list-elements](https://github.com/srikrishna0704/leetcode_problems/tree/master/0203-remove-linked-list-elements) |
+| [0206-reverse-linked-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0234-palindrome-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/srikrishna0704/leetcode_problems/tree/master/0021-merge-two-sorted-lists) |
 | [0203-remove-linked-list-elements](https://github.com/srikrishna0704/leetcode_problems/tree/master/0203-remove-linked-list-elements) |
+| [0206-reverse-linked-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0234-palindrome-linked-list) |
 ## Two Pointers
 |  |
