@@ -226,6 +226,7 @@ This repository is created to push my daily leetcode problems into github
 | [0203-remove-linked-list-elements](https://github.com/srikrishna0704/leetcode_problems/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0234-palindrome-linked-list) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
@@ -294,6 +295,7 @@ This repository is created to push my daily leetcode problems into github
 | [0145-binary-tree-postorder-traversal](https://github.com/srikrishna0704/leetcode_problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/srikrishna0704/leetcode_problems/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/srikrishna0704/leetcode_problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0543-diameter-of-binary-tree](https://github.com/srikrishna0704/leetcode_problems/tree/master/0543-diameter-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/srikrishna0704/leetcode_problems/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/srikrishna0704/leetcode_problems/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -351,4 +353,8 @@ This repository is created to push my daily leetcode problems into github
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/srikrishna0704/leetcode_problems/tree/master/0141-linked-list-cycle) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 <!---LeetCode Topics End-->
