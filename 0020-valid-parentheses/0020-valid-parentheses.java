@@ -1,22 +1,21 @@
 class Solution {
     public boolean isValid(String s) {
-          Stack<Character> st = new Stack<>();
-          for (char ch : s.toCharArray()) {
-            if (ch == '(' || ch == '{' || ch == '[')
-                st.push(ch);  // Push opening brackets to stack
-            else {
-                if (st.isEmpty()) return false;  // No matching opening bracket
-                char top = st.pop();
-
-                // Check for matching pair
-                if ((ch == ')' && top == '(') ||
-                    (ch == ']' && top == '[') ||
-                    (ch == '}' && top == '{'))
-                    continue;
-                else
-                    return false;
+        int n=s.length();
+        Stack<Character> st=new Stack<>();
+        for(int i=0;i<n;i++){
+            char ch=s.charAt(i);
+            if(ch=='(')st.add('(');
+            else if(ch=='{')st.add('{');
+            else if(ch=='[')st.add('[');
+            else{
+                if(st.empty())return false;
+                if(st.peek()=='[' && ch==']')st.pop();
+                else if(st.peek()=='{' && ch=='}')st.pop();
+                else if(st.peek()=='(' && ch==')')st.pop();
+                else return false;
             }
         }
-        return st.isEmpty();
+        if(!st.empty())return false;
+        return true;
     }
 }
