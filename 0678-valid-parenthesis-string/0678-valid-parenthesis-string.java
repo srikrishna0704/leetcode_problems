@@ -1,24 +1,32 @@
 class Solution {
     public boolean checkValidString(String s) {
         int n=s.length();
-        int min=0,max=0;
+        Stack<Integer> op=new Stack<>();
+        Stack<Integer> st=new Stack<>();
         for(int i=0;i<n;i++){
             char ch=s.charAt(i);
             if(ch=='('){
-                max++;
-                min++;
+                op.push(i);
             }
-            else if(ch==')'){
-                max--;
-                min--;
+            else if(ch=='*'){
+                st.push(i);
             }
             else{
-                min--;
-                max++;
+                if(!op.empty())op.pop();
+                else if(!st.empty())st.pop();
+                else return false;
             }
-            if(max<0)return false;
-            if(min<0)min=0;
         }
-        return min==0;
+        while(!op.empty()){
+            if(st.empty())return false;
+            else if(st.peek()>op.peek()){
+                st.pop();
+                op.pop();
+            }
+            else{
+                return false;
+            }
+        }
+        return true;
     }
 }
