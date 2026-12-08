@@ -20,6 +20,7 @@ This repository is created to push my daily leetcode problems into github
 | [0239-sliding-window-maximum](https://github.com/srikrishna0704/leetcode_problems/tree/master/0239-sliding-window-maximum) |
 | [0435-non-overlapping-intervals](https://github.com/srikrishna0704/leetcode_problems/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/srikrishna0704/leetcode_problems/tree/master/0455-assign-cookies) |
+| [0496-next-greater-element-i](https://github.com/srikrishna0704/leetcode_problems/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/srikrishna0704/leetcode_problems/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/srikrishna0704/leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
 | [0860-lemonade-change](https://github.com/srikrishna0704/leetcode_problems/tree/master/0860-lemonade-change) |
@@ -56,6 +57,7 @@ This repository is created to push my daily leetcode problems into github
 | [0144-binary-tree-preorder-traversal](https://github.com/srikrishna0704/leetcode_problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/srikrishna0704/leetcode_problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/srikrishna0704/leetcode_problems/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/srikrishna0704/leetcode_problems/tree/master/0678-valid-parenthesis-string) |
 | [0901-online-stock-span](https://github.com/srikrishna0704/leetcode_problems/tree/master/0901-online-stock-span) |
 ## Matrix
@@ -67,6 +69,7 @@ This repository is created to push my daily leetcode problems into github
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/srikrishna0704/leetcode_problems/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/srikrishna0704/leetcode_problems/tree/master/0085-maximal-rectangle) |
+| [0496-next-greater-element-i](https://github.com/srikrishna0704/leetcode_problems/tree/master/0496-next-greater-element-i) |
 | [0901-online-stock-span](https://github.com/srikrishna0704/leetcode_problems/tree/master/0901-online-stock-span) |
 ## Range Minimum/Maximum Query
 |  |
@@ -121,6 +124,7 @@ This repository is created to push my daily leetcode problems into github
 | [0141-linked-list-cycle](https://github.com/srikrishna0704/leetcode_problems/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/srikrishna0704/leetcode_problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0424-longest-repeating-character-replacement](https://github.com/srikrishna0704/leetcode_problems/tree/master/0424-longest-repeating-character-replacement) |
+| [0496-next-greater-element-i](https://github.com/srikrishna0704/leetcode_problems/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/srikrishna0704/leetcode_problems/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/srikrishna0704/leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/srikrishna0704/leetcode_problems/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
