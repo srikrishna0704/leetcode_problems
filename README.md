@@ -62,6 +62,7 @@ This repository is created to push my daily leetcode problems into github
 | [0234-palindrome-linked-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/srikrishna0704/leetcode_problems/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/srikrishna0704/leetcode_problems/tree/master/0678-valid-parenthesis-string) |
+| [0856-score-of-parentheses](https://github.com/srikrishna0704/leetcode_problems/tree/master/0856-score-of-parentheses) |
 | [0901-online-stock-span](https://github.com/srikrishna0704/leetcode_problems/tree/master/0901-online-stock-span) |
 ## Matrix
 |  |
@@ -154,6 +155,7 @@ This repository is created to push my daily leetcode problems into github
 | [0076-minimum-window-substring](https://github.com/srikrishna0704/leetcode_problems/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/srikrishna0704/leetcode_problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/srikrishna0704/leetcode_problems/tree/master/0678-valid-parenthesis-string) |
+| [0856-score-of-parentheses](https://github.com/srikrishna0704/leetcode_problems/tree/master/0856-score-of-parentheses) |
 | [1002-find-common-characters](https://github.com/srikrishna0704/leetcode_problems/tree/master/1002-find-common-characters) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/srikrishna0704/leetcode_problems/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/srikrishna0704/leetcode_problems/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
@@ -191,6 +193,7 @@ This repository is created to push my daily leetcode problems into github
 | ------- |
 | [0020-valid-parentheses](https://github.com/srikrishna0704/leetcode_problems/tree/master/0020-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/srikrishna0704/leetcode_problems/tree/master/0678-valid-parenthesis-string) |
+| [0856-score-of-parentheses](https://github.com/srikrishna0704/leetcode_problems/tree/master/0856-score-of-parentheses) |
 ## Sorting
 |  |
 | ------- |
