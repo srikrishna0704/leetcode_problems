@@ -64,6 +64,7 @@ This repository is created to push my daily leetcode problems into github
 | [0678-valid-parenthesis-string](https://github.com/srikrishna0704/leetcode_problems/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/srikrishna0704/leetcode_problems/tree/master/0856-score-of-parentheses) |
 | [0901-online-stock-span](https://github.com/srikrishna0704/leetcode_problems/tree/master/0901-online-stock-span) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/srikrishna0704/leetcode_problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Matrix
 |  |
 | ------- |
@@ -157,6 +158,7 @@ This repository is created to push my daily leetcode problems into github
 | [0678-valid-parenthesis-string](https://github.com/srikrishna0704/leetcode_problems/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/srikrishna0704/leetcode_problems/tree/master/0856-score-of-parentheses) |
 | [1002-find-common-characters](https://github.com/srikrishna0704/leetcode_problems/tree/master/1002-find-common-characters) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/srikrishna0704/leetcode_problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/srikrishna0704/leetcode_problems/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/srikrishna0704/leetcode_problems/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 ## Binary Search
