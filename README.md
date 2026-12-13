@@ -59,6 +59,7 @@ This repository is created to push my daily leetcode problems into github
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/srikrishna0704/leetcode_problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/srikrishna0704/leetcode_problems/tree/master/0145-binary-tree-postorder-traversal) |
+| [0155-min-stack](https://github.com/srikrishna0704/leetcode_problems/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/srikrishna0704/leetcode_problems/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/srikrishna0704/leetcode_problems/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/srikrishna0704/leetcode_problems/tree/master/0678-valid-parenthesis-string) |
@@ -115,6 +116,7 @@ This repository is created to push my daily leetcode problems into github
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/srikrishna0704/leetcode_problems/tree/master/0155-min-stack) |
 | [0901-online-stock-span](https://github.com/srikrishna0704/leetcode_problems/tree/master/0901-online-stock-span) |
 ## Data Stream
 |  |
