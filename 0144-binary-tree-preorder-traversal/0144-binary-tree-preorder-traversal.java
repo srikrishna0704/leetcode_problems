@@ -14,17 +14,17 @@
  * }
  */
 class Solution {
-    public void PreOrder(TreeNode node,List<Integer> res){
-        if(node==null){
-            return;
-        }
-        res.add(node.val);
-        PreOrder(node.left,res);
-        PreOrder(node.right,res);
-    }
     public List<Integer> preorderTraversal(TreeNode root) {
-        List<Integer> res=new ArrayList<>();
-        PreOrder(root,res);
-        return res;
+        List<Integer> ans=new ArrayList<>();
+        Stack<TreeNode> st=new Stack<>();
+        if(root==null) return ans;
+        st.push(root);
+        while(!st.empty()){
+            TreeNode cur= st.pop();
+            ans.add(cur.val);
+            if(cur.right!=null) st.push(cur.right);
+            if(cur.left!=null) st.push(cur.left);
+        }
+        return ans;
     }
 }
