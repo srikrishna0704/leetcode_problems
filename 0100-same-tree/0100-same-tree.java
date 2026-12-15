@@ -15,8 +15,15 @@
  */
 class Solution {
     public boolean isSameTree(TreeNode p, TreeNode q) {
-        if(p==null && q==null)return true;
-        if(p==null || q==null)return false;
-        return (p.val==q.val) && isSameTree(p.left, q.left) && isSameTree(p.right,q.right);
+        return helper(p,q);
+        
+    }
+    public boolean helper(TreeNode t1,TreeNode t2){
+        if(t1==null && t2==null)return true;
+        if(t1==null || t2==null)return false;
+        if(t1.val!=t2.val)return false;
+        boolean ans1=helper(t1.left,t2.left);
+        boolean ans2=helper(t1.right,t2.right);
+        return (ans1 && ans2 );
     }
 }
