@@ -15,13 +15,13 @@
  */
 class Solution {
     public boolean isSymmetric(TreeNode root) {
-        return root==null || isSymmetricCheck(root.left,root.right);
+        if(root==null)return true;
+        return (isSame(root.left,root.right));
     }
-    public boolean isSymmetricCheck(TreeNode left,TreeNode right){
-        if(left==null || right==null){
-            return left==right;
-        }
+    public boolean isSame(TreeNode left,TreeNode right){
+        if(left==null && right==null)return true;
+        if(left==null || right==null)return false;
         if(left.val!=right.val)return false;
-        return isSymmetricCheck(left.left,right.right) && isSymmetricCheck(left.right,right.left);
+        return(isSame(left.left,right.right) && isSame(left.right,right.left));
     }
 }
