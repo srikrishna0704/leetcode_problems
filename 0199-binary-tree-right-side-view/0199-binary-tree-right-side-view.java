@@ -15,14 +15,19 @@
  */
 class Solution {
     public List<Integer> rightSideView(TreeNode root) {
-        List<Integer> res=new ArrayList<>();
-        rsv(root,0,res);
-        return res;
-    }
-    public void rsv(TreeNode node,int level , List<Integer> res){
-        if(node==null)return ;
-        if(level == res.size()) res.add(node.val);
-        rsv(node.right,level+1,res);
-        rsv(node.left,level+1,res);
+        List<Integer> ans=new ArrayList<>();
+        Queue<TreeNode> q=new LinkedList<>();
+        if(root==null)return ans;
+        q.offer(root);
+        while(!q.isEmpty()){
+            int size=q.size();
+            for(int i=0;i<size;i++){
+                TreeNode node=q.poll();
+                if(i==size-1)ans.add(node.val);
+                if(node.left!=null)q.offer(node.left);
+                if(node.right!=null)q.offer(node.right);
+            }
+        }
+        return ans;
     }
 }
